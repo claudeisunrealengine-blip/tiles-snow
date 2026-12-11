@@ -28,5 +28,4 @@ Notes: edge and corner tiles are simple borders, not seamless autotile transitio
 | drift_or_patch | tiles/drift_or_patch.png | snowdrift |
 | corner_in | tiles/corner_in.png | inner corner |
 
-Rebuild: node scripts/tiles-family-gen.mjs snow
 Deterministic: each tile's seed comes from its name, so reruns give the same output.
