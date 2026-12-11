@@ -1,0 +1,29 @@
+{
+  "name": "Snow Tiles",
+  "pack": "tiles-snow",
+  "theme": "snow",
+  "tile_size": 16,
+  "columns": 8,
+  "rows": 2,
+  "count": 16,
+  "sheet": "sheet-16.png",
+  "palette_colours": 16,
+  "tiles": [
+    "ground_a",
+    "ground_b",
+    "ground_c",
+    "path",
+    "edge_n",
+    "edge_w",
+    "edge_e",
+    "edge_s",
+    "prop_tall",
+    "prop_round",
+    "prop_rock",
+    "prop_log",
+    "detail_a",
+    "water_or_ice",
+    "drift_or_patch",
+    "corner_in"
+  ]
+}
